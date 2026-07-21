@@ -1,6 +1,7 @@
 import type { Dictionary } from "@/lib/i18n/types";
 import type { Locale } from "@/lib/i18n/locales";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import MobileMenu from "@/components/MobileMenu";
 
 function Logo() {
   return (
@@ -75,25 +76,30 @@ export default function Header({
             )}
           </span>
         </div>
+
         <nav
-          className="flex items-center gap-3 text-[13px] sm:gap-5"
+          className="hidden items-center gap-5 text-[13px] lg:flex"
           aria-label="Primary"
         >
           <span className="font-semibold">{dict.home}</span>
           <span
-            className="hidden rounded-full border border-edge px-3 py-1 text-muted sm:inline-block"
+            className="whitespace-nowrap rounded-full border border-edge px-3 py-1 text-muted"
             aria-label={`${dict.centers} — ${dict.comingSoon}`}
           >
             {dict.centers} · {dict.comingSoon}
           </span>
           <span
-            className="hidden rounded-full border border-edge px-3 py-1 text-muted sm:inline-block"
+            className="whitespace-nowrap rounded-full border border-edge px-3 py-1 text-muted"
             aria-label={`${dict.events} — ${dict.comingSoon}`}
           >
             {dict.events} · {dict.comingSoon}
           </span>
           <LanguageSwitcher locale={locale} />
         </nav>
+
+        <div className="lg:hidden">
+          <MobileMenu locale={locale} dict={dict} />
+        </div>
       </div>
     </header>
   );

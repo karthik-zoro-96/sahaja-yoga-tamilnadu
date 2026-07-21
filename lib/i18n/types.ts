@@ -8,6 +8,9 @@ export type Dictionary = {
     comingSoon: string;
     centers: string;
     events: string;
+    menu: string;
+    openMenu: string;
+    closeMenu: string;
   };
   hero: {
     eyebrow: string;

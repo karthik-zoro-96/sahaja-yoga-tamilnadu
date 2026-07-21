@@ -12,6 +12,9 @@ const dictionary: Dictionary = {
     comingSoon: "Coming soon",
     centers: "Centers",
     events: "Events",
+    menu: "Menu",
+    openMenu: "Open menu",
+    closeMenu: "Close menu",
   },
   hero: {
     eyebrow: "Sahaja Yoga Tamil Nadu",

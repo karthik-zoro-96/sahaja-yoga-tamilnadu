@@ -11,6 +11,9 @@ const dictionary: Dictionary = {
     comingSoon: "விரைவில்",
     centers: "மையங்கள்",
     events: "நிகழ்வுகள்",
+    menu: "பட்டியல்",
+    openMenu: "பட்டியலைத் திற",
+    closeMenu: "பட்டியலை மூடு",
   },
   hero: {
     eyebrow: "சஹஜ யோகா தமிழ்நாடு",
