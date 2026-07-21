@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Design 1a — "Soft & Serene": muted rose, cream, soft saffron */
+:root {
+  --background: oklch(97% 0.014 75);
+  --foreground: oklch(27% 0.02 40);
+  --muted: oklch(45% 0.02 45);
+  --card: oklch(99% 0.008 75);
+  --edge: oklch(90% 0.02 70);
+  --accent-from: oklch(60% 0.11 350); /* muted rose */
+  --accent-to: oklch(78% 0.12 70); /* soft saffron */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-edge: var(--edge);
+  --color-accent-from: var(--accent-from);
+  --color-accent-to: var(--accent-to);
+  --font-sans: var(--font-work-sans), var(--font-noto-sans-tamil),
+    ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-spectral), var(--font-noto-serif-tamil), serif;
+  --font-mono: ui-monospace, "SF Mono", monospace;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent-from) 40%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-from);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
