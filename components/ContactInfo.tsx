@@ -8,13 +8,19 @@ export default function ContactInfo({
   dict: Dictionary["contact"];
 }) {
   return (
-    <section className="mx-auto max-w-3xl px-6 py-14 sm:px-12">
+    <section
+      id="contact"
+      className="mx-auto max-w-3xl px-6 py-14 sm:px-12"
+    >
       <SectionReveal className="grid gap-10 sm:grid-cols-2">
         <div>
           <h2 className="font-heading text-2xl font-medium">
             {dict.heading}
           </h2>
-          <p className="mt-3.5 leading-relaxed text-muted">{dict.body}</p>
+          <div
+            className="mt-3.5 leading-relaxed text-muted"
+            dangerouslySetInnerHTML={{ __html: dict.body }}
+          />
         </div>
         <dl className="flex flex-col gap-3 text-sm">
           <div className="flex gap-2">

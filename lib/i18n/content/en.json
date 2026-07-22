@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "title": "Sahaja Yoga Tamil Nadu",
+    "description": "Free meditation and inner peace through Sahaja Yoga, across Tamil Nadu."
+  },
+  "nav": {
+    "siteName": "Sahaja Yoga",
+    "siteNameSecondary": "Tamil Nadu",
+    "skipToContent": "Skip to content",
+    "home": "Home",
+    "comingSoon": "Coming soon",
+    "centers": "Centers",
+    "events": "Events",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "Sahaja Yoga Tamil Nadu",
+    "title": "Find stillness within.",
+    "tamilAccent": "உள்ளார்ந்த அமைதியைக் கண்டறிக",
+    "subtitle": "A simple, free meditation technique — practised daily in homes and meditation centres across Tamil Nadu. Supported by a community of practitioners, yours to try whenever you're ready.",
+    "primaryCta": "Begin meditation",
+    "secondaryCta": "Learn more",
+    "photoCaption": "Her Holiness Shri Mataji Nirmala Devi"
+  },
+  "about": {
+    "heading": "About Sahaja Yoga",
+    "quotes": [
+      {
+        "text": "A star is shining within us and that is our Spirit.",
+        "attribution": "Shri Mataji Nirmala Devi"
+      },
+      {
+        "text": "Meditation is the only way you can grow — because...",
+        "attribution": "Shri Mataji Nirmala Devi"
+      },
+      {
+        "text": "In thoughtless awareness nobody can touch you, that's your fortress.",
+        "attribution": "Shri Mataji Nirmala Devi"
+      }
+    ]
+  },
+  "centersTeaser": {
+    "heading": "Our presence in Tamil Nadu",
+    "comingSoon": "Coming soon"
+  },
+  "contact": {
+    "heading": "Get in touch",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp"
+  },
+  "footer": {
+    "rights": "Sahaja Yoga Tamil Nadu. All rights reserved."
+  }
+}

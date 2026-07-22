@@ -173,12 +173,18 @@ export default function Hero({
         animate={reduceMotion ? { opacity: 1 } : { opacity: 1, y: 0 }}
         transition={{ duration: 0.4, delay: CTA_DELAY, ease: "easeInOut" }}
       >
-        <span className="cursor-default rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background">
+        <a
+          href="#contact"
+          className="rounded-full bg-foreground px-6 py-3 text-sm font-medium text-background"
+        >
           {dict.primaryCta}
-        </span>
-        <span className="cursor-default rounded-full border border-edge px-6 py-3 text-sm font-medium">
+        </a>
+        <a
+          href="#about"
+          className="rounded-full border border-edge px-6 py-3 text-sm font-medium"
+        >
           {dict.secondaryCta}
-        </span>
+        </a>
       </motion.div>
     </section>
   );

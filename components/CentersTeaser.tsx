@@ -19,9 +19,10 @@ export default function CentersTeaser({
                 {dict.comingSoon}
               </span>
             </div>
-            <p className="max-w-[56ch] leading-relaxed text-muted">
-              {dict.body}
-            </p>
+            <div
+              className="max-w-[56ch] leading-relaxed text-muted"
+              dangerouslySetInnerHTML={{ __html: dict.body }}
+            />
           </div>
           <div
             aria-hidden="true"

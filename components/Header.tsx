@@ -67,13 +67,8 @@ export default function Header({
         <div className="flex items-center gap-3.5">
           <Logo />
           <span className="whitespace-nowrap font-heading text-[19px] font-medium">
-            {locale === "ta" ? (
-              "சஹஜ யோகா தமிழ்நாடு"
-            ) : (
-              <>
-                Sahaja Yoga <span className="opacity-70">Tamil Nadu</span>
-              </>
-            )}
+            {dict.siteName}{" "}
+            <span className="opacity-70">{dict.siteNameSecondary}</span>
           </span>
         </div>
 

@@ -70,7 +70,7 @@ export default async function RootLayout({
           href="#main"
           className="sr-only z-50 rounded-md bg-card px-4 py-2 font-sans text-sm focus:not-sr-only focus:absolute focus:top-4 focus:left-4"
         >
-          Skip to content
+          {dict.nav.skipToContent}
         </a>
         <Header locale={locale} dict={dict.nav} />
         <main id="main" className="flex-1">
