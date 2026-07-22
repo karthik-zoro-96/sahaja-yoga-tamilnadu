@@ -17,7 +17,7 @@ export default async function HomePage({
   return (
     <>
       <Hero dict={dict.hero} locale={locale} />
-      <About dict={dict.about} />
+      <About dict={dict.about} locale={locale} />
       <CentersTeaser dict={dict.centersTeaser} />
       <ContactInfo dict={dict.contact} />
     </>

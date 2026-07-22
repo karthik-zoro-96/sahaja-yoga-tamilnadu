@@ -8,6 +8,7 @@
     "siteNameSecondary": "தமிழ்நாடு",
     "skipToContent": "உள்ளடக்கத்திற்குச் செல்",
     "home": "முகப்பு",
+    "about": "எங்களைப் பற்றி",
     "comingSoon": "விரைவில்",
     "centers": "மையங்கள்",
     "events": "நிகழ்வுகள்",
@@ -25,14 +26,25 @@
     "photoCaption": "Her Holiness Shri Mataji Nirmala Devi"
   },
   "about": {
+    "eyebrow": "நடைமுறை பற்றி",
+    "title": "[TBD by Tamil practitioner — needs community review]",
+    "summary": "[TBD by Tamil practitioner — needs community review]",
+    "quote": "[TBD by Tamil practitioner — needs community review]",
+    "quoteAttribution": "ஸ்ரீ மாதாஜி நிர்மலா தேவி",
+    "aboutCtaText": "[TBD by Tamil practitioner]",
+    "storyEyebrow": "எங்கள் கதை",
     "heading": "சஹஜ யோகா பற்றி",
+    "practiceHeading": "நடைமுறை",
+    "founderTitle": "நிறுவனர், சஹஜ யோகா",
+    "founderLifespan": "1923 – 2011",
+    "tnHeading": "தமிழ்நாட்டில்",
     "quotes": [
       {
         "text": "நமக்குள் ஒரு நட்சத்திரம் ஒளிர்கிறது, அதுவே நமது ஆவி (Spirit).",
         "attribution": "Shri Mataji Nirmala Devi"
       },
       {
-        "text": "தியானம் மட்டுமே நீங்கள் வளரக்கூடிய வழி — ஏனெனில்...",
+        "text": "தியானம் மட்டுமே நீங்கள் வளரக்கூடிய வழி — ஏனெனில் நீங்கள் தியானிக்கும்போது, நீங்கள் அமைதியில் இருக்கிறீர்கள். நீங்கள் சிந்தனையற்ற விழிப்புணர்வில் இருக்கிறீர்கள். பின்னர் விழிப்புணர்வின் வளர்ச்சி நிகழ்கிறது.",
         "attribution": "Shri Mataji Nirmala Devi"
       },
       {

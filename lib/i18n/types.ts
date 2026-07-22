@@ -13,6 +13,7 @@ export type Dictionary = {
     siteNameSecondary: string;
     skipToContent: string;
     home: string;
+    about: string;
     comingSoon: string;
     centers: string;
     events: string;
@@ -30,7 +31,22 @@ export type Dictionary = {
     photoCaption: string;
   };
   about: {
+    // Homepage "About the practice" summary card.
+    eyebrow: string;
+    title: string;
+    summary: string;
+    quote: string;
+    quoteAttribution: string;
+    aboutCtaText: string;
+
+    // /about page ("Our Story").
+    storyEyebrow: string;
+    // Reused as the /about page's <h1>.
     heading: string;
+    practiceHeading: string;
+    founderTitle: string;
+    founderLifespan: string;
+    tnHeading: string;
     // Pre-rendered trusted HTML (parsed from prose/about-body.*.md via `marked`).
     // Not raw text, not raw markdown — never re-escape or re-parse.
     body: string;

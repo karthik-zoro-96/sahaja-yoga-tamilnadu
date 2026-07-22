@@ -5,6 +5,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import type { Dictionary } from "@/lib/i18n/types";
 import type { Locale } from "@/lib/i18n/locales";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import NavLinks from "@/components/NavLinks";
 
 function MenuIcon() {
   return (
@@ -121,7 +122,7 @@ export default function MobileMenu({
                 className="flex flex-col items-start gap-4 text-[15px]"
                 aria-label="Primary"
               >
-                <span className="font-semibold">{dict.home}</span>
+                <NavLinks locale={locale} dict={dict} />
                 <span
                   className="rounded-full border border-edge px-3 py-1 text-muted"
                   aria-label={`${dict.centers} — ${dict.comingSoon}`}

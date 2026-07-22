@@ -8,6 +8,7 @@
     "siteNameSecondary": "Tamil Nadu",
     "skipToContent": "Skip to content",
     "home": "Home",
+    "about": "About",
     "comingSoon": "Coming soon",
     "centers": "Centers",
     "events": "Events",
@@ -25,14 +26,25 @@
     "photoCaption": "Her Holiness Shri Mataji Nirmala Devi"
   },
   "about": {
+    "eyebrow": "About the practice",
+    "title": "A meditation technique, not a belief system.",
+    "summary": "Sahaja Yoga is a simple method of meditation based on an experience called Self-Realization — the awakening of a subtle inner energy within every person. Once awakened, it brings a state of thoughtless awareness. It asks nothing of you beforehand — no belief, no lifestyle change, no fee. You simply experience it, and then decide for yourself.",
+    "quote": "A star is shining within us and that is our Spirit.",
+    "quoteAttribution": "Shri Mataji Nirmala Devi",
+    "aboutCtaText": "Read the full story",
+    "storyEyebrow": "Our story",
     "heading": "About Sahaja Yoga",
+    "practiceHeading": "The Practice",
+    "founderTitle": "Founder, Sahaja Yoga",
+    "founderLifespan": "1923 – 2011",
+    "tnHeading": "In Tamil Nadu",
     "quotes": [
       {
         "text": "A star is shining within us and that is our Spirit.",
         "attribution": "Shri Mataji Nirmala Devi"
       },
       {
-        "text": "Meditation is the only way you can grow — because...",
+        "text": "Meditation is the only way you can grow — because when you meditate, you are in silence. You are in thoughtless awareness. Then the growth of awareness takes place.",
         "attribution": "Shri Mataji Nirmala Devi"
       },
       {
