@@ -43,7 +43,6 @@ export type Dictionary = {
     storyEyebrow: string;
     // Reused as the /about page's <h1>.
     heading: string;
-    practiceHeading: string;
     founderTitle: string;
     founderLifespan: string;
     tnHeading: string;

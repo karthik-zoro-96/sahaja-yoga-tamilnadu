@@ -1,3 +1,5 @@
+Sahaja Yoga was founded in 1970 by Shri Mataji Nirmala Devi in India, and is now practised in over 100 countries.
+
 ## A meditation technique, not a belief system
 
 Sahaja Yoga is a simple method of meditation based on an experience called Self-Realization — the awakening of a subtle inner energy, often called Kundalini, that lies dormant within every person. Once awakened, it brings a state of thoughtless awareness: a quiet mind, and a felt sense of balance in the body and emotions.
