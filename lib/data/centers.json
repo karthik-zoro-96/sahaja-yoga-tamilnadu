@@ -1,0 +1,338 @@
+[
+  {
+    "slNo": 1,
+    "city": "PATTIPULAM/chengalpattu",
+    "address": "Sahaja Yoga Meditation Pattipulam Ashram, Mamalla Farm Road, Near Bharata Muni Street, Pattipulam, Tamil Nadu 603104",
+    "coordinatorName": "Ms. Aashika",
+    "coordinatorMobile": 9384616142,
+    "coordinatorEmail": "Aashika6mukesh@gmail.com"
+  },
+  {
+    "slNo": 2,
+    "city": "ERUKKANCHERI Chennai",
+    "address": "ERUKKANCHERI : 24/3F, ETHIRAJSWAMY street,  Erukkancheri,Chennai - 600118",
+    "coordinatorName": "Mr Saravanan P",
+    "coordinatorMobile": 9500131154,
+    "coordinatorEmail": "saravana.nirmalite@gmail.com"
+  },
+  {
+    "slNo": 3,
+    "city": "T.NAGAR Chennai",
+    "address": "(MAIN CENTER) : Thakkar Bapa Vidhyalaya, CIT Nagar East, CIT Nagar, Chennai, Tamil Nadu 600017",
+    "coordinatorName": "Mr. Manivannan",
+    "coordinatorMobile": 9176207999,
+    "coordinatorEmail": "manivannan.h@gmail.com"
+  },
+  {
+    "slNo": 4,
+    "city": "MYLAPORE Chennai",
+    "address": "Andhra Mahila Sabha, 109, Luz Church Road, Mylapore (Behind Nageswara Rao Park) Chennai - 600004",
+    "coordinatorName": "Mrs.Sushma",
+    "coordinatorMobile": 9176207999,
+    "coordinatorEmail": "sushmamanivannan@gmail.com"
+  },
+  {
+    "slNo": 5,
+    "city": "THIRUVANMIYUR Chennai",
+    "address": "Sri Sankara Matric HS School, Valmiki Nagar, Thiruvalluvar Nagar, Thiruvanmiyur, Chennai, Tamil Nadu 600041",
+    "coordinatorName": "Mrs. Mathangi",
+    "coordinatorMobile": 8056244110,
+    "coordinatorEmail": "Mathangi.sy@outlook.com"
+  },
+  {
+    "slNo": 6,
+    "city": "CHROMPET Chennai",
+    "address": "Sri Ayyaswamy Iyer School, Ayyaswamy School St, Nehru Nagar, Chromepet, Chennai, Tamil Nadu 600044",
+    "coordinatorName": "Mrs. Nandhini",
+    "coordinatorMobile": 7395965485,
+    "coordinatorEmail": "maginandy0385@gmail.com"
+  },
+  {
+    "slNo": 7,
+    "city": "VILLIVAKKAM Chennai",
+    "address": "Shri Krishnaswamy Matriculation Hr.Sec. School A Type Block 7, Sidco Nagar Villivakkam Chennai - 600049",
+    "coordinatorName": "Mr. Venkatesh",
+    "coordinatorMobile": 7904198412,
+    "coordinatorEmail": "venkatprabhu2373@gmail.com"
+  },
+  {
+    "slNo": 8,
+    "city": "ANNA NAGAR Chennai",
+    "address": "Shri Krishnaswamy Matriculation Hr. Sec. School 9-14 A, J Block, 15th Street, Vaigai Colony, Anna Nagar West, Chennai 600 040",
+    "coordinatorName": "Mrs. Chithra",
+    "coordinatorMobile": 9840923868,
+    "coordinatorEmail": "chitraananth5@gmail.com"
+  },
+  {
+    "slNo": 9,
+    "city": "VELACHERY Chennai",
+    "address": "Vedasreni Bhajana Sabha (First Floor), 19/7a Brahmin Street, Velachery, (Lane Adjacent To Velachery Dhandeeswaram Bus Stop) Chennai 600 042",
+    "coordinatorName": "Mrs. Deepak",
+    "coordinatorMobile": 9840260684,
+    "coordinatorEmail": "deepaknit@gmail.com"
+  },
+  {
+    "slNo": 10,
+    "city": "CHETPET  Chennai",
+    "address": "Makkal Oozhiar Mandapam, School Rd, MS Colony, Mangalapuram, Chetpet, Chennai, Tamil Nadu 600031, India",
+    "coordinatorName": "Mrs. Minati",
+    "coordinatorMobile": 9841989697,
+    "coordinatorEmail": "Minatipraveenkumar@gmail.com"
+  },
+  {
+    "slNo": 11,
+    "city": "ADYAR Chennai",
+    "address": "Sri Muthumari Amman Temple, South Indira Nagar, Aanmeega Samooga Maiyam, No. 1, 17th Cross, Indira Nagar, Adyar, Chennai‑20",
+    "coordinatorName": "Mrs. Jayasree",
+    "coordinatorMobile": 9962825215,
+    "coordinatorEmail": "jayasree.doraswamy@gmail.com"
+  },
+  {
+    "slNo": 12,
+    "city": "VIRUGAMBAKKAM Chennai",
+    "address": "Padma Sarangapani Higher Sec. School, 2nd main road, Venkatesa Nagar Extension 2, Venkatesa Nagar, Virugambakkam (near RTO office), Chennai 600092",
+    "coordinatorName": "Mr. Amit Gupta",
+    "coordinatorMobile": "98314 64639",
+    "coordinatorEmail": "amitgupta1608@gmail.com"
+  },
+  {
+    "slNo": 13,
+    "city": "THORAIPAKKAM Chennai",
+    "address": "SAHAJA YOGA MEDITATION CENTRE, EXCEL  FLAT NO 1 - B/PLOT NO 68(FIRST FLOOR), SKANDAN APARTMENTS, Raju Nagar 1st Main Rd, Raj Nagar, Thoraipakkam, Tamil Nadu 600097",
+    "coordinatorName": "Mr. Arun Chakravarthy",
+    "coordinatorMobile": 9710135555,
+    "coordinatorEmail": "onlinemdevins@gmail.com"
+  },
+  {
+    "slNo": 14,
+    "city": "AMBATTUR  Chennai",
+    "address": "Aanmeeka Samaajam Sathsangam Trust (ASMSST), 15, Sathsangam St, Venkatapuram, Ambattur, Chennai, Tamil Nadu 600053",
+    "coordinatorName": "Mrs. Latha",
+    "coordinatorMobile": 9176726242,
+    "coordinatorEmail": "latharavikumar@yahoo.in"
+  },
+  {
+    "slNo": 15,
+    "city": "PERUMBAKKAM  Chennai",
+    "address": "New place to be identified; Earlier it was in an apt which did not allow outsiders",
+    "coordinatorName": "Mrs. Priyanka",
+    "coordinatorMobile": 7358759811,
+    "coordinatorEmail": "priyanka.cheerath@gmail.com"
+  },
+  {
+    "slNo": 16,
+    "city": "PERUNGALATHUR chengalpattu",
+    "address": "Sahaja Yoga Meditation Center : No.2, Plot, Nirmala Bavan, 2nd Floor, 17, 5th St, Vishnu Nagar, New Perungalathur, Chennai, Tamil Nadu 600063",
+    "coordinatorName": "Mr Rajasekar",
+    "coordinatorMobile": 9436921957,
+    "coordinatorEmail": "rajasekar010101@gmail.com"
+  },
+  {
+    "slNo": 17,
+    "city": "VALASARAVAKKAM Chennai",
+    "address": "Sun Shine Play School, Kamakshi Nagar, Valasaravakkam, Chennai, Tamil Nadu 600087",
+    "coordinatorName": "Mrs Visalakshi",
+    "coordinatorMobile": 9360816226,
+    "coordinatorEmail": "visa.skys86@gmail.com"
+  },
+  {
+    "slNo": 18,
+    "city": "Tenkasi",
+    "address": "Kasi viswanathar temple hall, Tenkasi",
+    "coordinatorName": "Mr Senthorapandian",
+    "coordinatorMobile": 8778846588,
+    "coordinatorEmail": "mathidurai73@gmail.com"
+  },
+  {
+    "slNo": 19,
+    "city": "Chengalpattu",
+    "address": "Prasan Vidya Bala Mandir, 99, Periya Maniyakara Street, Chengalpattu - 603001",
+    "coordinatorName": "Mrs. Gajalakshmi",
+    "coordinatorMobile": 9994513557,
+    "coordinatorEmail": "raja.gaja76@gmail.com"
+  },
+  {
+    "slNo": 20,
+    "city": "Arakkonam  RANIPET",
+    "address": "SAHAJA YOGA MEDITATION CENTRE OLD NO: 147, NEW NO: 18, NETAJI STREET, LACHIYA IYANAR STREET, ASHOK NAGAR, ARAKKONAM.",
+    "coordinatorName": "Mr. Saravanan M",
+    "coordinatorMobile": 9884849976,
+    "coordinatorEmail": "jsmsahaj@gmail.com"
+  },
+  {
+    "slNo": 21,
+    "city": "Acharapakkam  Chengalpattu",
+    "address": "Xcellence academia hub, Excellent Coaching Centre, No 1 Nehru Nagar, GST Road, Acharapakkam – 603301 (Old Krishna Bhavan Hotel)",
+    "coordinatorName": "Mrs. Jayachitra",
+    "coordinatorMobile": 9994674564,
+    "coordinatorEmail": "bchitra1080@gmail.com"
+  },
+  {
+    "slNo": 22,
+    "city": "Kadamalaiputhur Chengalpattu",
+    "address": "Panchayat Union Middle School, Orathi Road, Kadamalaiputhur",
+    "coordinatorName": "Mrs. Kamatchi",
+    "coordinatorMobile": 9940923195,
+    "coordinatorEmail": "Kamsri177@gmail.com"
+  },
+  {
+    "slNo": 23,
+    "city": "Perumperkandigai Chengalpattu",
+    "address": "Central madurantakam Anganwadi Maiyam, GV6P+99W, Maduranthakam, Tamil Nadu 603306",
+    "coordinatorName": "Mrs. Sivakami",
+    "coordinatorMobile": 9444006393,
+    "coordinatorEmail": "sivakamijayaprakash6@gmail.com"
+  },
+  {
+    "slNo": 24,
+    "city": "Kuyavarpalayam  Puducherry",
+    "address": "NTS International School, Lenin St, Kuyavarpalayam, Puducherry, 605013",
+    "coordinatorName": "Mr Kirubakaran",
+    "coordinatorMobile": 8098701870,
+    "coordinatorEmail": "srimakrupa@gmail.com"
+  },
+  {
+    "slNo": 25,
+    "city": "Poothurai  Puducherry",
+    "address": "Sahajayoga Ashram, R. K. T Farm, Poothurai Main Road, Poothurai, Puducherry, Tamil Nadu 605111",
+    "coordinatorName": "Mr Kirubakaran",
+    "coordinatorMobile": 8098701870,
+    "coordinatorEmail": "srimakrupa@gmail.com"
+  },
+  {
+    "slNo": 26,
+    "city": "Hosur  Krishnagiri",
+    "address": "Sunrise Play School, 5/348, Bharti Nagar, Hosur, Tamil Nadu 635126.(near Dwaraka nagar)",
+    "coordinatorName": "Mrs. Rajeshwari",
+    "coordinatorMobile": 9488091610,
+    "coordinatorEmail": "santhoshraj29793@gmail.com"
+  },
+  {
+    "slNo": 27,
+    "city": "Erode ERODE",
+    "address": "52 APG Road mitaikaar veedthi Near, VOC park road, Erode. 638004",
+    "coordinatorName": "Mrs. Sakshi",
+    "coordinatorMobile": 8072671588,
+    "coordinatorEmail": "saakshimakhija4112@gmail.com"
+  },
+  {
+    "slNo": 28,
+    "city": "Salem Salem",
+    "address": "Manurkula Devanga Higher Secondary School, Marakada veethi, Venus building, Near Pal market, Salem 636002",
+    "coordinatorName": "Mrs. Anitha",
+    "coordinatorMobile": 8610977186,
+    "coordinatorEmail": "pcmolty@gmail.com"
+  },
+  {
+    "slNo": 29,
+    "city": "Solipalayam Tiruppur",
+    "address": "20 Ananda Avenue, 15 Velampalayam, Solipalayam, Tiruppur – 641654",
+    "coordinatorName": "Mr. Vivek",
+    "coordinatorMobile": 7010947360,
+    "coordinatorEmail": "vivekrajr8@gmail.com"
+  },
+  {
+    "slNo": 30,
+    "city": "Udumalaipettai   Tiruppur",
+    "address": "Tirupathi mahal, Indra Nagar, Dharapuram Road, Udumalpet. 642126 Tiruppur district.",
+    "coordinatorName": "Mrs. Shankari",
+    "coordinatorMobile": 9487843884,
+    "coordinatorEmail": "sankarikrudt@gmail.com"
+  },
+  {
+    "slNo": 31,
+    "city": "Coimbatore",
+    "address": "Sindhu Sadan Community hall, 11, Sir CV Raman Street, Opposite To Corporation Girls Higher Secondary School, R.S.Puram, Coimbatore -641002",
+    "coordinatorName": "Mr. Ramachandran",
+    "coordinatorMobile": 9092524511,
+    "coordinatorEmail": "ramachandran15469@gmail.com"
+  },
+  {
+    "slNo": 32,
+    "city": "Perianaickenpalayam  Coimbatore",
+    "address": "SF No.142, Near AVB Matriculation Higher Secondary School, MTP Main Road, Ramanarayanan Mills, Perianaickenpalayam, Coimbatore-641020, Tamil Nadu",
+    "coordinatorName": "Mr. Karthik Raj",
+    "coordinatorMobile": 8248964679,
+    "coordinatorEmail": "srimakrupa@gmail.com"
+  },
+  {
+    "slNo": 33,
+    "city": "Peelamedu Coimbatore",
+    "address": "Kovai Peelamedu Pudur Arulmigu Mariamman Balamurugan Temple Premises, Bajanai Mandapam, Near R.T.O. Office, Peelamedu, Coimbatore-641004.",
+    "coordinatorName": "Mr. Kannapan",
+    "coordinatorMobile": 8870520007,
+    "coordinatorEmail": "jsmsahaj@gmail.com"
+  },
+  {
+    "slNo": 34,
+    "city": "Pollachi  Pollachi",
+    "address": "Cheran nagar, Behind Sree Krishna hotel, near new Bus stand, Coimbatore main road, Pollachi 642001",
+    "coordinatorName": "Mrs. Shenbagavalli",
+    "coordinatorMobile": 9566605183,
+    "coordinatorEmail": ""
+  },
+  {
+    "slNo": 35,
+    "city": "Theni   Theni",
+    "address": "THENI : Sahaja Yoga Aalayam, Plot No 24, Digital Garden, Unjampatti, Annanji, Theni – 625531",
+    "coordinatorName": "Mr. Saravanan R",
+    "coordinatorMobile": 8667783849,
+    "coordinatorEmail": "saravananguna2011@gmail.com"
+  },
+  {
+    "slNo": 36,
+    "city": "Tiruchirappalli  TRICHY",
+    "address": "K.A.P.V.Primary School. North East Extn., Thillai Nagar, Trichy- 600018.",
+    "coordinatorName": "Mr. Kandeeban",
+    "coordinatorMobile": 9884305010,
+    "coordinatorEmail": "nirmalkandeeban@gmail.com"
+  },
+  {
+    "slNo": 37,
+    "city": "Neyveli Neyveli",
+    "address": "157 Kavery Street, Thanthai Periyar Nagar, (Muthumariamman temple 2nd street) Neyveli",
+    "coordinatorName": "Mrs. Nalini",
+    "coordinatorMobile": 6381594021,
+    "coordinatorEmail": "maheswari"
+  },
+  {
+    "slNo": 38,
+    "city": "Karaikudi, Karaikudi",
+    "address": "KARAIKUDI : Valluvar nagar last st, near Aircel tower, Karaikudi - 630022",
+    "coordinatorName": "Mrs. Shakti",
+    "coordinatorMobile": 7708852566,
+    "coordinatorEmail": "evening"
+  },
+  {
+    "slNo": 39,
+    "city": "Tindivanam  Viluppuram",
+    "address": "Tagore Higher Secondary School (CBSE) No. 59,Rottikara Street, Tindivanam Villupuram, India 604001 Tamil Nadu",
+    "coordinatorName": "Mrs. Manimegalai",
+    "coordinatorMobile": 9894411036,
+    "coordinatorEmail": "sahajarul@gmail.com"
+  },
+  {
+    "slNo": 40,
+    "city": "Madurai MADURAI",
+    "address": "MADURAI : PSY SCHOOL, 59, 2nd St, Cs Nagar, Sivakami Nagar, Madurai, Tamil Nadu 625014",
+    "coordinatorName": "Mr. Murali",
+    "coordinatorMobile": 9384188760,
+    "coordinatorEmail": "syradha@gmail.com"
+  },
+  {
+    "slNo": 41,
+    "city": "Melur MADURAI",
+    "address": "Oxford Institute, Opposite Govt General Hospital, Melur",
+    "coordinatorName": "Mrs. Jayashankari",
+    "coordinatorMobile": 9842124150,
+    "coordinatorEmail": "s.jeyasankari04@gmail.com"
+  },
+  {
+    "slNo": 42,
+    "city": "Kovilpatti Thoothukudi",
+    "address": "Shree Nirmal Bhavan, 4QWR+22R, East street, Vanaramutti, Tamil Nadu 628721",
+    "coordinatorName": "Mr Rajasekar",
+    "coordinatorMobile": 9436921957,
+    "coordinatorEmail": "rajasekar010101@gmail.com"
+  }
+]
