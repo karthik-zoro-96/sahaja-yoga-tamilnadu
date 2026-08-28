@@ -5,7 +5,7 @@
   },
   "nav": {
     "siteName": "சஹஜ யோகா",
-    "siteNameSecondary": "தமிழ்நாடு",
+    "siteNameSecondary": "தமிழ்நாடு மற்றும் புதுச்சேரி",
     "skipToContent": "உள்ளடக்கத்திற்குச் செல்",
     "home": "முகப்பு",
     "about": "எங்களைப் பற்றி",
@@ -24,6 +24,31 @@
     "primaryCta": "தியானத்தைத் தொடங்குங்கள்",
     "secondaryCta": "மேலும் அறிக",
     "photoCaption": "Her Holiness Shri Mataji Nirmala Devi"
+  },
+  "benefits": {
+    "heading": "[TBD by Tamil practitioner — needs community review]",
+    "items": [
+      "[TBD by Tamil practitioner]",
+      "[TBD by Tamil practitioner]",
+      "[TBD by Tamil practitioner]",
+      "[TBD by Tamil practitioner]",
+      "[TBD by Tamil practitioner]"
+    ]
+  },
+  "centers": {
+    "eyebrow": "எங்களைக் கண்டறியுங்கள்",
+    "title": "தமிழ்நாடு முழுவதும் எங்கள் மையங்கள்",
+    "subtitle": "{cityCount} நகரங்களில் {count} சஹஜ யோகா மையங்கள்",
+    "mapEyebrow": "தமிழ்நாடு முழுவதும்",
+    "mapHeading": "நாங்கள் கூடும் இடங்கள்",
+    "mapCaption": "மைய பெயரைப் பார்க்க ஒரு குறியைக் கிளிக் செய்யவும், அல்லது திசைகளுக்குக் கீழே உள்ள அட்டையைக் கிளிக் செய்யவும்.",
+    "mapLoading": "வரைபடம் ஏற்றப்படுகிறது…",
+    "callButton": "அழைக்க",
+    "emailButton": "மின்னஞ்சல்",
+    "directionsButton": "வழிகளைப் பெறுக",
+    "allFilter": "அனைத்தும்",
+    "emptyMessage": "இதுவரை மையங்கள் பட்டியலிடப்படவில்லை.",
+    "coordinatorLabel": "ஒருங்கிணைப்பாளர்"
   },
   "about": {
     "eyebrow": "நடைமுறை பற்றி",

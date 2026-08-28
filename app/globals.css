@@ -47,3 +47,66 @@ body {
   outline-offset: 2px;
   border-radius: 2px;
 }
+
+/* Centers page map (react-leaflet) — warm-tint the OSM tiles and restyle
+   Leaflet's default UI chrome to match the site's cream/rose palette
+   instead of leaving it looking like a bolted-on generic widget. */
+.centers-map .leaflet-tile-pane {
+  filter: sepia(18%) saturate(65%) hue-rotate(-6deg) brightness(1.04);
+}
+
+/* Leaflet's default divIcon wrapper adds a white background + border meant
+   for icon images — strip it so our inline-SVG pin (see CentersMapInner)
+   renders without a clashing box around it. */
+.centers-map .leaflet-div-icon {
+  background: transparent;
+  border: none;
+}
+
+.centers-map .leaflet-popup-content-wrapper {
+  background: var(--card);
+  color: var(--foreground);
+  border: 1px solid var(--edge);
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 24px -8px rgba(30, 20, 10, 0.25);
+}
+
+.centers-map .leaflet-popup-content {
+  margin: 10px 14px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.centers-map .leaflet-popup-tip {
+  background: var(--card);
+  border: 1px solid var(--edge);
+  box-shadow: none;
+}
+
+.centers-map .leaflet-control-zoom {
+  border: 1px solid var(--edge) !important;
+  border-radius: 0.5rem !important;
+  overflow: hidden;
+}
+
+.centers-map .leaflet-control-zoom a {
+  background: var(--card) !important;
+  color: var(--foreground) !important;
+  border-color: var(--edge) !important;
+}
+
+.centers-map .leaflet-control-zoom a:hover {
+  background: var(--background) !important;
+  color: var(--accent-from) !important;
+}
+
+.centers-map .leaflet-control-attribution {
+  background: color-mix(in srgb, var(--card) 85%, transparent) !important;
+  color: var(--muted) !important;
+  font-size: 10px !important;
+}
+
+.centers-map .leaflet-control-attribution a {
+  color: var(--muted) !important;
+}

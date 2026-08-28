@@ -30,6 +30,26 @@ export type Dictionary = {
     secondaryCta: string;
     photoCaption: string;
   };
+  benefits: {
+    heading: string;
+    items: string[];
+  };
+  centers: {
+    eyebrow: string;
+    title: string;
+    // Contains literal "{count}" and "{cityCount}" placeholders.
+    subtitle: string;
+    mapEyebrow: string;
+    mapHeading: string;
+    mapCaption: string;
+    mapLoading: string;
+    callButton: string;
+    emailButton: string;
+    directionsButton: string;
+    allFilter: string;
+    emptyMessage: string;
+    coordinatorLabel: string;
+  };
   about: {
     // Homepage "About the practice" summary card.
     eyebrow: string;

@@ -9,8 +9,7 @@ import BlurReveal from "@/components/ui/BlurReveal";
 
 // Reveal schedule: each delay starts only after the previous element has
 // visually settled (see plan) — not a flat/even stagger.
-const EYEBROW_DELAY = 0;
-const HEADLINE_DELAY = 0.2;
+const HEADLINE_DELAY = 0;
 const HEADLINE_STAGGER = 0.06;
 const HEADLINE_WORD_DURATION = 0.4;
 // Headline settle time: HEADLINE_DELAY + (words-1)*STAGGER + WORD_DURATION.
@@ -46,15 +45,6 @@ export default function Hero({
             "radial-gradient(circle, oklch(90% 0.06 70) 0%, transparent 72%)",
         }}
       />
-
-      <motion.p
-        className="relative text-center text-[13px] font-semibold uppercase tracking-[0.14em] text-accent-from"
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.35, delay: EYEBROW_DELAY, ease: "easeInOut" }}
-      >
-        {dict.eyebrow}
-      </motion.p>
 
       <WordReveal
         as="h1"

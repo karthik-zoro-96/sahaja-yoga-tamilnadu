@@ -5,7 +5,7 @@
   },
   "nav": {
     "siteName": "Sahaja Yoga",
-    "siteNameSecondary": "Tamil Nadu",
+    "siteNameSecondary": "Tamil Nadu and Pondicherry",
     "skipToContent": "Skip to content",
     "home": "Home",
     "about": "About",
@@ -18,12 +18,37 @@
   },
   "hero": {
     "eyebrow": "Sahaja Yoga Tamil Nadu",
-    "title": "Find stillness within.",
+    "title": "Practise Sahaja Yoga.",
     "tamilAccent": "உள்ளார்ந்த அமைதியைக் கண்டறிக",
     "subtitle": "A simple, free meditation technique — practised daily in homes and meditation centres across Tamil Nadu. Supported by a community of practitioners, yours to try whenever you're ready.",
     "primaryCta": "Begin meditation",
     "secondaryCta": "Learn more",
     "photoCaption": "Her Holiness Shri Mataji Nirmala Devi"
+  },
+  "benefits": {
+    "heading": "Practise Sahaja Yoga for",
+    "items": [
+      "To awaken the Sacred Energy (Kundalini) within you and to get self-realization",
+      "Self-realization makes oneself get yoga, a state of knowing the Truth and the complete Knowledge",
+      "Seeking stops, fills with satisfaction — joy follows complete satisfaction",
+      "Special joy (Niranand) makes any maya secondary, hence a worry-less life",
+      "Complete physical and mental health will be the by-products"
+    ]
+  },
+  "centers": {
+    "eyebrow": "Find us",
+    "title": "Our centres across Tamil Nadu",
+    "subtitle": "{count} Sahaja Yoga centres in {cityCount} cities",
+    "mapEyebrow": "Across Tamil Nadu",
+    "mapHeading": "Where we gather",
+    "mapCaption": "Click a pin to see the centre name, or a card below for directions.",
+    "mapLoading": "Loading map…",
+    "callButton": "Call",
+    "emailButton": "Email",
+    "directionsButton": "Get directions",
+    "allFilter": "All",
+    "emptyMessage": "No centres listed yet.",
+    "coordinatorLabel": "Coordinator"
   },
   "about": {
     "eyebrow": "About the practice",

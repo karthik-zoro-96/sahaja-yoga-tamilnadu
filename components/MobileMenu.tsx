@@ -125,12 +125,6 @@ export default function MobileMenu({
                 <NavLinks locale={locale} dict={dict} />
                 <span
                   className="rounded-full border border-edge px-3 py-1 text-muted"
-                  aria-label={`${dict.centers} — ${dict.comingSoon}`}
-                >
-                  {dict.centers} · {dict.comingSoon}
-                </span>
-                <span
-                  className="rounded-full border border-edge px-3 py-1 text-muted"
                   aria-label={`${dict.events} — ${dict.comingSoon}`}
                 >
                   {dict.events} · {dict.comingSoon}

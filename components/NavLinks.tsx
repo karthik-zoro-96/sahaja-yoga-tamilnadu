@@ -17,6 +17,7 @@ export default function NavLinks({
   const pathname = usePathname();
   const isHomeActive = pathname === `/${locale}`;
   const isAboutActive = pathname.startsWith(`/${locale}/about`);
+  const isCentersActive = pathname.startsWith(`/${locale}/centers`);
 
   return (
     <>
@@ -31,6 +32,12 @@ export default function NavLinks({
         className={`${linkClassName ?? ""} ${isAboutActive ? "font-semibold" : "text-muted"}`}
       >
         {dict.about}
+      </Link>
+      <Link
+        href={`/${locale}/centers`}
+        className={`${linkClassName ?? ""} ${isCentersActive ? "font-semibold" : "text-muted"}`}
+      >
+        {dict.centers}
       </Link>
     </>
   );
