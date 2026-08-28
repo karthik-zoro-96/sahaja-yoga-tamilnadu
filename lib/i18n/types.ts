@@ -14,9 +14,7 @@ export type Dictionary = {
     skipToContent: string;
     home: string;
     about: string;
-    comingSoon: string;
     centers: string;
-    events: string;
     menu: string;
     openMenu: string;
     closeMenu: string;

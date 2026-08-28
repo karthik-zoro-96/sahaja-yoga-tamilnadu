@@ -37,12 +37,6 @@ export default function Header({
           aria-label="Primary"
         >
           <NavLinks locale={locale} dict={dict} />
-          <span
-            className="whitespace-nowrap rounded-full border border-edge px-3 py-1 text-muted"
-            aria-label={`${dict.events} — ${dict.comingSoon}`}
-          >
-            {dict.events} · {dict.comingSoon}
-          </span>
           <LanguageSwitcher locale={locale} />
         </nav>
 
