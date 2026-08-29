@@ -86,6 +86,7 @@ export default function CentersFinder({
 
         <div className="lg:sticky lg:top-20">
           <CentersMap
+            centers={visible}
             caption={dict.mapCaption}
             loadingLabel={dict.mapLoading}
             selectedSlNo={selectedSlNo}

@@ -6,7 +6,7 @@ import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
 import MarkerClusterGroup from "react-leaflet-cluster";
 import "leaflet/dist/leaflet.css";
 import "leaflet.markercluster/dist/MarkerCluster.css";
-import { centers } from "@/lib/data/centers";
+import type { Center } from "@/lib/data/centers";
 import centerCoordsData from "@/lib/data/centers-coords.json";
 
 // Roughly the geographic center of Tamil Nadu.
@@ -45,8 +45,40 @@ function createClusterIcon(cluster: { getChildCount: () => number }) {
 }
 
 type Props = {
+  centers: Center[];
   selectedSlNo: number | null;
 };
+
+// Re-frames the map to fit whatever the region filter currently narrows the
+// list down to. Skips the very first run so the initial load keeps the
+// tuned default view (TN_CENTER/DEFAULT_ZOOM) instead of immediately
+// refitting to all 42 points.
+function FitToVisible({ centers }: { centers: Center[] }) {
+  const map = useMap();
+  const hasMounted = useRef(false);
+
+  useEffect(() => {
+    if (!hasMounted.current) {
+      hasMounted.current = true;
+      return;
+    }
+
+    const points = centers
+      .map((c) => centerCoords[String(c.slNo)])
+      .filter((p): p is { lat: number; lng: number } => !!p);
+    if (points.length === 0) return;
+
+    if (points.length === 1) {
+      map.flyTo([points[0].lat, points[0].lng], 12, { duration: 0.8 });
+      return;
+    }
+
+    const bounds = L.latLngBounds(points.map((p) => [p.lat, p.lng]));
+    map.flyToBounds(bounds, { padding: [30, 30], duration: 0.8 });
+  }, [centers, map]);
+
+  return null;
+}
 
 // Lives inside <MapContainer> (react-leaflet's map instance is only
 // reachable via useMap() from a descendant) — reveals whichever center the
@@ -95,7 +127,7 @@ function RevealSelected({
   return null;
 }
 
-export default function CentersMapInner({ selectedSlNo }: Props) {
+export default function CentersMapInner({ centers, selectedSlNo }: Props) {
   const markerRefs = useRef<Map<number, L.Marker>>(new Map());
   const clusterGroupRef = useRef<L.MarkerClusterGroup | null>(null);
 
@@ -110,6 +142,7 @@ export default function CentersMapInner({ selectedSlNo }: Props) {
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       />
+      <FitToVisible centers={centers} />
       <RevealSelected
         selectedSlNo={selectedSlNo}
         markerRefs={markerRefs}

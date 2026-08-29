@@ -2,6 +2,7 @@
 
 import { Suspense } from "react";
 import dynamic from "next/dynamic";
+import type { Center } from "@/lib/data/centers";
 
 // react-leaflet/leaflet touch `window` at module-evaluation time, which
 // crashes Next's server build even behind a client-only render gate — the
@@ -16,12 +17,14 @@ const CentersMapInner = dynamic(
 );
 
 type Props = {
+  centers: Center[];
   caption: string;
   loadingLabel: string;
   selectedSlNo: number | null;
 };
 
 export default function CentersMap({
+  centers,
   caption,
   loadingLabel,
   selectedSlNo,
@@ -36,7 +39,7 @@ export default function CentersMap({
             </div>
           }
         >
-          <CentersMapInner selectedSlNo={selectedSlNo} />
+          <CentersMapInner centers={centers} selectedSlNo={selectedSlNo} />
         </Suspense>
       </div>
       <p className="mt-3 text-center text-xs text-muted">{caption}</p>
