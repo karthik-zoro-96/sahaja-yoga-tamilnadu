@@ -3,14 +3,15 @@
 import { useEffect, useRef } from "react";
 import L from "leaflet";
 import { MapContainer, Marker, Popup, TileLayer, useMap } from "react-leaflet";
+import MarkerClusterGroup from "react-leaflet-cluster";
 import "leaflet/dist/leaflet.css";
+import "leaflet.markercluster/dist/MarkerCluster.css";
 import { centers } from "@/lib/data/centers";
 import centerCoordsData from "@/lib/data/centers-coords.json";
 
 // Roughly the geographic center of Tamil Nadu.
 const TN_CENTER: [number, number] = [10.9, 78.4];
 const DEFAULT_ZOOM = 7;
-const SELECTED_ZOOM = 12;
 
 type CoordsMap = Record<string, { lat: number; lng: number } | null>;
 const centerCoords = centerCoordsData as CoordsMap;
@@ -30,36 +31,55 @@ const pinIcon = L.divIcon({
   popupAnchor: [0, -30],
 });
 
+// Theme-colored cluster bubble, sized in three steps by how many centers it
+// groups — replaces markercluster's default yellow/orange/red icon set so
+// it reads as part of the same palette as the individual pins.
+function createClusterIcon(cluster: { getChildCount: () => number }) {
+  const count = cluster.getChildCount();
+  const size = count < 10 ? 34 : count < 25 ? 42 : 50;
+  return L.divIcon({
+    html: `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;border-radius:9999px;background:var(--accent-from);color:var(--background);border:2px solid var(--background);font-family:var(--font-sans);font-weight:600;font-size:${count < 10 ? 13 : 14}px;box-shadow:0 2px 8px -2px rgba(30,20,10,0.35);">${count}</div>`,
+    className: "centers-map-cluster",
+    iconSize: [size, size],
+  });
+}
+
 type Props = {
   selectedSlNo: number | null;
 };
 
 // Lives inside <MapContainer> (react-leaflet's map instance is only
-// reachable via useMap() from a descendant) — flies to and opens the
-// popup for whichever center the list on the left was clicked for.
-function FlyToSelected({
+// reachable via useMap() from a descendant) — reveals whichever center the
+// list on the left was clicked for. zoomToShowLayer is markercluster's own
+// primitive for this: it zooms/pans/spiderfies as needed to un-hide a
+// clustered marker, then runs the callback once it's actually on screen —
+// a plain map.flyTo() would land on the spot but leave the marker hidden
+// inside its cluster bubble.
+function RevealSelected({
   selectedSlNo,
   markerRefs,
+  clusterGroupRef,
 }: {
   selectedSlNo: number | null;
   markerRefs: React.RefObject<Map<number, L.Marker>>;
+  clusterGroupRef: React.RefObject<L.MarkerClusterGroup | null>;
 }) {
   const map = useMap();
 
   useEffect(() => {
     if (selectedSlNo == null) return;
-    const point = centerCoords[String(selectedSlNo)];
-    if (!point) return;
-    map.flyTo([point.lat, point.lng], SELECTED_ZOOM, { duration: 0.8 });
     const marker = markerRefs.current.get(selectedSlNo);
-    marker?.openPopup();
-  }, [selectedSlNo, map, markerRefs]);
+    const clusterGroup = clusterGroupRef.current;
+    if (!marker || !clusterGroup) return;
+    clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+  }, [selectedSlNo, map, markerRefs, clusterGroupRef]);
 
   return null;
 }
 
 export default function CentersMapInner({ selectedSlNo }: Props) {
   const markerRefs = useRef<Map<number, L.Marker>>(new Map());
+  const clusterGroupRef = useRef<L.MarkerClusterGroup | null>(null);
 
   return (
     <MapContainer
@@ -72,26 +92,38 @@ export default function CentersMapInner({ selectedSlNo }: Props) {
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
       />
-      <FlyToSelected selectedSlNo={selectedSlNo} markerRefs={markerRefs} />
-      {centers.map((center) => {
-        const point = centerCoords[String(center.slNo)];
-        if (!point) return null;
-        return (
-          <Marker
-            key={center.slNo}
-            position={[point.lat, point.lng]}
-            icon={pinIcon}
-            ref={(marker) => {
-              if (marker) markerRefs.current.set(center.slNo, marker);
-              else markerRefs.current.delete(center.slNo);
-            }}
-          >
-            <Popup>
-              <span className="font-medium">{center.city}</span>
-            </Popup>
-          </Marker>
-        );
-      })}
+      <RevealSelected
+        selectedSlNo={selectedSlNo}
+        markerRefs={markerRefs}
+        clusterGroupRef={clusterGroupRef}
+      />
+      <MarkerClusterGroup
+        ref={clusterGroupRef}
+        chunkedLoading
+        iconCreateFunction={createClusterIcon}
+        maxClusterRadius={50}
+        spiderfyOnMaxZoom
+      >
+        {centers.map((center) => {
+          const point = centerCoords[String(center.slNo)];
+          if (!point) return null;
+          return (
+            <Marker
+              key={center.slNo}
+              position={[point.lat, point.lng]}
+              icon={pinIcon}
+              ref={(marker) => {
+                if (marker) markerRefs.current.set(center.slNo, marker);
+                else markerRefs.current.delete(center.slNo);
+              }}
+            >
+              <Popup>
+                <span className="font-medium">{center.city}</span>
+              </Popup>
+            </Marker>
+          );
+        })}
+      </MarkerClusterGroup>
     </MapContainer>
   );
 }
