@@ -71,7 +71,25 @@ function RevealSelected({
     const marker = markerRefs.current.get(selectedSlNo);
     const clusterGroup = clusterGroupRef.current;
     if (!marker || !clusterGroup) return;
-    clusterGroup.zoomToShowLayer(marker, () => marker.openPopup());
+
+    // zoomToShowLayer registers its own moveend/animationend listeners and
+    // doesn't cancel them if called again before they fire. Clicking a
+    // second list item while the first one's zoom/pan was still in flight
+    // left those stale listeners to run against a torn-down popup, crashing
+    // inside Leaflet's _adjustPan with a null map reference. map.stop()
+    // settles any in-progress animation immediately so each reveal starts
+    // from a clean state, and the cancelled flag stops this callback from
+    // acting if an even newer selection arrives before it resolves.
+    let cancelled = false;
+    map.stop();
+    clusterGroup.zoomToShowLayer(marker, () => {
+      if (cancelled) return;
+      marker.openPopup();
+    });
+
+    return () => {
+      cancelled = true;
+    };
   }, [selectedSlNo, map, markerRefs, clusterGroupRef]);
 
   return null;
