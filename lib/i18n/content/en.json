@@ -77,7 +77,8 @@
   },
   "centersTeaser": {
     "heading": "Our presence in Tamil Nadu",
-    "comingSoon": "Coming soon"
+    "body": "{count} Sahaja Yoga centres across {cityCount} districts of Tamil Nadu and Puducherry — find one near you.",
+    "cta": "View all centres"
   },
   "contact": {
     "heading": "Get in touch",

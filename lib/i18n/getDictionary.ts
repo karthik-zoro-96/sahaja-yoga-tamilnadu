@@ -8,9 +8,8 @@ import type { Dictionary } from "./types";
 
 // Everything in en.json/ta.json except the prose fields, which are sourced
 // from lib/i18n/content/prose/*.md instead (see lib/i18n/content/README.md).
-type JsonContent = Omit<Dictionary, "about" | "centersTeaser" | "contact"> & {
+type JsonContent = Omit<Dictionary, "about" | "contact"> & {
   about: Omit<Dictionary["about"], "body" | "founderBio" | "tnBody">;
-  centersTeaser: Omit<Dictionary["centersTeaser"], "body">;
   contact: Omit<Dictionary["contact"], "body">;
 };
 
@@ -33,19 +32,16 @@ export const getDictionary = cache(
   async (locale: Locale): Promise<Dictionary> => {
     const { default: json } = await jsonContent[locale]();
 
-    const [aboutBody, founderBio, tnBody, centersTeaserBody, contactBody] =
-      await Promise.all([
-        readProse("about-body", locale),
-        readProse("about-founder-bio", locale),
-        readProse("about-tn-body", locale),
-        readProse("centers-teaser", locale),
-        readProse("contact", locale),
-      ]);
+    const [aboutBody, founderBio, tnBody, contactBody] = await Promise.all([
+      readProse("about-body", locale),
+      readProse("about-founder-bio", locale),
+      readProse("about-tn-body", locale),
+      readProse("contact", locale),
+    ]);
 
     return {
       ...json,
       about: { ...json.about, body: aboutBody, founderBio, tnBody },
-      centersTeaser: { ...json.centersTeaser, body: centersTeaserBody },
       contact: { ...json.contact, body: contactBody },
     };
   },

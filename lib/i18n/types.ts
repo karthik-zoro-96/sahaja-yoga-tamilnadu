@@ -75,9 +75,9 @@ export type Dictionary = {
   };
   centersTeaser: {
     heading: string;
-    // Pre-rendered trusted HTML from prose/centers-teaser.*.md.
+    // Contains literal "{count}" and "{cityCount}" placeholders.
     body: string;
-    comingSoon: string;
+    cta: string;
   };
   contact: {
     heading: string;
