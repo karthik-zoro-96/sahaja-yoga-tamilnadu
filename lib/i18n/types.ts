@@ -64,6 +64,7 @@ export type Dictionary = {
     founderTitle: string;
     founderLifespan: string;
     tnHeading: string;
+    tnCta: string;
     // Pre-rendered trusted HTML (parsed from prose/about-body.*.md via `marked`).
     // Not raw text, not raw markdown — never re-escape or re-parse.
     body: string;

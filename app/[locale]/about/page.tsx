@@ -80,10 +80,10 @@ export default async function AboutPage({
             dangerouslySetInnerHTML={{ __html: about.tnBody }}
           />
           <Link
-            href={`/${locale}#contact`}
+            href={`/${locale}/centers`}
             className="mt-12 inline-block rounded-full border border-edge px-6 py-3 text-sm font-medium"
           >
-            {dict.contact.heading} →
+            {about.tnCta} →
           </Link>
         </SectionReveal>
       </section>
